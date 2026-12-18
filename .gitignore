@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+checkpoints/
+*-backup*
+checkpoints-before-repair*
+*.bak
+*.resume-backup-*
+trainer_process.log
